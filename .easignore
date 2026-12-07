@@ -1,0 +1,56 @@
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Expo
+.expo/
+.expo-shared/
+ios/
+android/
+apps/mobile/ios/
+apps/mobile/android/
+*.ipa
+*.apk
+*.aab
+
+# Keep nutrition.db for EAS Build! Do NOT ignore it here.
+
+# Path B model weights — large binaries
+src/inference/pathB/models/*.pte
+src/inference/pathB/models/*.tflite
+apps/mobile/src/inference/pathB/models/*.pte
+apps/mobile/src/inference/pathB/models/*.tflite
+
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.mobileprovision
+*.keystore
+
+# Golden set / eval data
+eval/data/
+eval/reports/
+eval/.promptfoo/
+
+.DS_Store
+*.log
+
+# Raw USDA source CSVs
+tools/nutrition-data/data/
+
+# Not needed to build the app: keep them out of the upload to the build service.
+# (An .easignore replaces .gitignore, so untracked folders in the working
+# directory would otherwise be uploaded too.)
+docs/
+reports/
+research_notes/
+app-audit/
+skills/
+.claude/
+.superpowers/
+other-claude-subagent-prompts.md
+product-roadmap-session-prompts.md

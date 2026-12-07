@@ -1,0 +1,11 @@
+/** Home lane: the pieces the Home, Food and Workouts tabs compose. Feature cards live in their own lanes. */
+export { AreaGrid } from './AreaGrid'
+export { DayHeader, DayScreen } from './DayHeader'
+export { HealthScoreCard } from './HealthScoreCard'
+export { Hero } from './Hero'
+export { TrainingActivityCard, workoutIcon } from './TrainingActivityCard'
+export { noonOf, WEEKDAY } from './WeekStrip'
+export { heroMeters, type HeroMeter } from './hero-core'
+export { useWaterGoal, useWaterToday } from './water'
+export { homeCards, type HomeCard } from './home-cards-core'
+export { workoutTile } from './stat-tiles-core'
